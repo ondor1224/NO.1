@@ -7,7 +7,10 @@ public class Player : MonoBehaviour
     private float turn;
     public float turnSpeed;
     private Rigidbody rb;
-
+    public float hp = 100f;
+    public float maxhp = 100f;
+    public GameObject[] Inventory = new GameObject[2];
+    public GameObject[] Boom;
 
     public void Start()
     {
