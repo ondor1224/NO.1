@@ -10,7 +10,8 @@ public class Player : MonoBehaviour
     public float hp = 100f;
     public float maxhp = 100f;
     public GameObject[] Inventory = new GameObject[2];
-    public GameObject[] Boom;
+    public bool Boom = true;
+    public int Money; 
 
     public void Start()
     {
