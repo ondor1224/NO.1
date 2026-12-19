@@ -31,6 +31,16 @@ public class Player : MonoBehaviour
         {
             rb.AddForce(transform.forward * move * speed);
         }
+
+        if(Input.GetKeyDown(KeyCode.Space) && Boom == true)
+        {
+            Boom = false;
+            Debug.Log("Boom!");
+        }
+        else
+        {
+            return;
+        }
     }
 
 }

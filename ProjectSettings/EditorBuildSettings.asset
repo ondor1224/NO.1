@@ -4,5 +4,20 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Ondor/Snce/Title.unity
+    guid: cef4c320a99452147af19876a0f7386e
+  - enabled: 1
+    path: Assets/Ondor/Snce/Game.unity
+    guid: f1cc9aa7b47981d419d43287cd09d032
+  - enabled: 1
+    path: Assets/Ondor/Snce/Clear.unity
+    guid: 9d9cc399e1c585b40a4cbf4eb6c674c8
+  - enabled: 1
+    path: Assets/Ondor/Snce/Home.unity
+    guid: 3c4ff78846fa4bc419f364022c654a48
+  - enabled: 1
+    path: Assets/Ondor/Snce/Over.unity
+    guid: 0eca685adccf8e246b8af49be7d56480
   m_configObjects: {}

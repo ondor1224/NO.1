@@ -6149,7 +6149,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b9a305e18de0c04dbd257a21cd47087, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Postprocessing.Runtime::UnityEngine.Rendering.PostProcessing.PostProcessVolume
-  sharedProfile: {fileID: 11400000, guid: b7d09c75f8eb9584dbdba549a4b89015, type: 2}
+  sharedProfile: {fileID: 11400000, guid: 64292bd7996e8794aba0ae51e0740d7d, type: 2}
   isGlobal: 1
   blendDistance: 0
   weight: 1
